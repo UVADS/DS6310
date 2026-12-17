@@ -13,9 +13,11 @@
 
 ### Course materials
 
-- [Computer Age Statistical Inference: Algorithms, Evidence, and Data Science](https://hastie.su.domains/CASI/) (CASI)
+- [Computer Age Statistical Inference: Algorithms, Evidence, and Data Science](https://hastie.su.domains/CASI/) (Efron & Hastie)
 
 - [Statistical Inference](https://pages.stat.wisc.edu/~shao/stat610/Casella_Berger_Statistical_Inference.pdf) (Casella & Berger)
+
+- [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/) (Mohri, Rostamizadeh, and Talwalkar)
 
 - Course notes
 
