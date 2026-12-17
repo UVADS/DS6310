@@ -1,4 +1,4 @@
-## Theory II: Inference & Prediction - Spring 2026
+## Theory II: Inference & Prediction - Spring 2027
 
 ### Course information
 
