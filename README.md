@@ -34,30 +34,6 @@
 
 ### Topics
 
-1. Foundations of inference
-  - Sampling distributions
-  - Point estimation, interval estimation, and hypothesis testing
-  - Optimality criteria
-
-2. Likelihood methods
-  - Parametric models and exponential families
-  - Information
-  - Maximum likelihood
-  
-3. Asymptotic evaluations
-  - Consistency
-  - Delta method
-  - Asymptotic properties of MLEs
-
-4. Bootstrapping and resampling methods
-  - The jackknife estimate of standard error
-  - Non-parametric bootstrap
-  - Parametric bootstrap
-
-5. Prediction
-  - Estimates of predictive accuracy
-  - Shrinkage and ridge regression
-  - Contemporary ideas in prediction (if time allows)
 
 --------------
 
